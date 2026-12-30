@@ -1,197 +1,376 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Maki-Tech</title>
+
     <link rel="stylesheet" href="styles.css">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/x-icon" href="images/fav.ico">
-    </head>
-<body>
-    <div class="home-div">
-    <header>
-        <nav class="nav-bar">
-            <ul>
-                <li><a href="#home">HOME</a></li>
-                <li><a href="#about">ABOUT</a></li>
-                <li><a href="#passion">PASSION</a></li>
-                <li><a href="#favourites">FAVOURITES</a></li>
-                <li><a href="#contact">CONTACT</a></li>
-            </ul>
-        </nav>
-    </header>
 
-    <section class="home" id="home">
-        <div class="home-content">
-         <p class="name">MEKIDES MARYE</p>  
-         <P class="content">Web Developer & Digital Creator</P> 
-         <p class="talk">I am trying to build  clean, responsive websites and digital experiances that help business grow. 
-            I also want to work with AI and cloud technologies to create smart, scalable solutions.
-         </p>
-        </div>
-    </section>
-    <div class="scroll-indicator">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="icon" type="image/x-icon" href="images/fav.ico">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="home-div">
+
+        <header>
+            <nav class="nav-bar">
+                <ul>
+                    <li><a href="#home">HOME</a></li>
+                    <li><a href="#about">ABOUT</a></li>
+                    <li><a href="#passion">PASSION</a></li>
+                    <li><a href="#favourites">FAVOURITES</a></li>
+                    <li><a href="#journey">JOURNEY</a></li>
+                    <li><a href="#beyond">BEYOND</a></li>
+                    <li><a href="#contact">CONTACT</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="home" id="home">
+
+            <div class="home-content">
+
+                <p class="typing-text">
+                    <span id="typing"></span>
+                </p>
+
+                <p class="name">MEKIDES MARYE</p>
+
+                <p class="content">Web Developer & Digital Creator</p>
+
+                <p class="talk">
+                    I am trying to build clean, responsive websites and digital experiences that help business grow.
+                    I also want to work with AI and cloud technologies to create smart, scalable solutions.
+                </p>
+
+            </div>
+
+        </section>
+
+        <div class="scroll-indicator">
             <span>SCROLL</span>
             <a href="#about" class="down-arrow">↓</a>
         </div>
-</div>
-        <section class="about" id="about">
-            <div>
-                <h1 class="about-heading">ABOUT ME</h1>
-                <p class="about-content">I am a third-year student at Bahir Dar University, Poly Campus, with a strong passion for technology and innovation.
-                   My interests mainly focus on Software Engineering, Web Development, Artificial Intelligence, and Cloud Computing. 
-                   Currently, I am developing my skills in HTML, CSS, and JavaScript while continuously exploring new technologies and improving my problem-solving abilities.
-                    </p>
-                    <p class="about-content">I consider creativity, curiosity, and a willingness to learn as some of my greatest strengths.
-                     I believe in respecting every developer, sharing knowledge, embracing new experiences, and learning from others because growth comes through collaboration and continuous improvement.
-                      My goal is to become a skilled Full-Stack Developer and contribute to building innovative digital solutions powered by modern technologies.</p>
-                      <div class="scroll">
-                    <span>SCROLL</span>
-                    <a href="#passion" class="down-arrow">↓</a>
-                </div>
-            </div>
-        </section>
 
-        <section class="passion" id="passion">
-    <div class="passion-content">
-        <h1>MY PASSIONS</h1>
-        <p class="passion-intro">
-            Exploring technology, embracing creativity, and building
-            innovative solutions for tomorrow.
-        </p>
-
-        <div class="passion-cards">
-
-            <div class="passion-card">
-                <h2>Software Engineering</h2>
-                <p>Designing and developing reliable software solutions
-                   that solve real-world problems.</p>
-            </div>
-
-            <div class="passion-card">
-                <h2>Web Development</h2>
-                <p>Creating modern, responsive, and user-friendly
-                   websites and digital experiences.</p>
-            </div>
-
-            <div class="passion-card">
-                <h2>Artificial Intelligence</h2>
-                <p>Exploring intelligent technologies that make
-                   systems smarter and more helpful.</p>
-            </div>
-
-            <div class="passion-card">
-                <h2>Cloud Computing</h2>
-                <p>Discovering scalable technologies and modern
-                   cloud-based solutions.</p>
-            </div>
-            <div class="scroll-fav">
-                    <span>SCROLL</span>
-                    <a href="#favourites" class="down-arrow">↓</a>
-                </div>
-        </section>
-
-        <section class="favourites" id="favourites">
-
-            <div class="favourites-content">
-                <h1>MY FAVOURITES</h1>
-
-                <p class="favourites-intro">
-                    The technologies, tools, and ideas that inspire my
-                    creativity and encourage my continuous learning.
-                </p>
-
-                <div class="favourite-cards">
-
-                    <div class="favourite-card">
-                        <h2>Favourite Technologies</h2>
-                        <p>HTML</p>
-                        <p>CSS</p>
-                        <p>JavaScript</p>
-                        <p>Artificial Intelligence</p>
-                        <p>Cloud Computing</p>
-                    </div>
-
-                    <div class="favourite-card">
-                        <h2>Favourite Tools</h2>
-                        <p>Visual Studio Code</p>
-                        <p>Git & GitHub</p>
-                        <p>Figma</p>
-                    </div>
-
-                    <div class="favourite-card">
-                        <h2>Learning Resources</h2>
-                        <p>FreeCodeCamp</p>
-                        <p>W3Schools</p>
-                        <p>SuperSimpleDev</p>
-                    </div>
-
-                    <div class="favourite-card">
-                        <h2>Inspirational Quotes</h2>
-                        <p>"Never stop learning."</p>
-                        <p>"Creativity is intelligence having fun."</p>
-                        <p>"Every problem is an opportunity to learn."</p>
-                    </div>
-
-                </div>
-            </div>
-
-            <div class="scroll-con">
-                <span>SCROLL</span>
-                <a href="#contact" class="down-arrow">↓</a>
-            </div>
-
-        </section>
-
-        <section class="contact" id="contact">
-
-            <div class="contact-content">
-                <h1>LET'S CONNECT</h1>
-
-                <p class="contact-intro">
-                    Have a project idea, an opportunity, or simply want to connect?
-                    I'd love to hear from you!
-                </p>
-
-                <div class="contact-container">
-
-                    <div class="contact-info">
-                        <h2>Get In Touch</h2>
-                        <p>
-                            I'm always open to learning, sharing ideas,
-                            collaborating, and exploring new opportunities.
-                        </p>
-
-                        <p>Email: 
-                            <a href="mailto:your-email@example.com">
-                                mekidesmarye1919@gmail.com
-                            </a>
-                        </p>
-                    </div>
-
-                    <form class="contact-form">
-
-                        <input type="text" placeholder="Your Name" required>
-
-                        <input type="email" placeholder="Your Email" required>
-
-                        <input type="text" placeholder="Subject">
-
-                        <textarea placeholder="Your Message" rows="5" required></textarea>
-
-                        <button type="submit">Send Message</button>
-
-                    </form>
-
-                </div>
-            </div>
-
-        </section>
-
-        <footer class="footer">
-            <p>© 2026 Mekides Marye | Web Developer</p>
-        </footer>
     </div>
+
+    <section class="about" id="about">
+
+        <div>
+
+            <h1 class="about-heading">ABOUT ME</h1>
+
+            <p class="about-content">
+                I am a third-year student at Bahir Dar University, Poly Campus, with a strong passion for technology and innovation.
+                My interests mainly focus on Software Engineering, Web Development, Artificial Intelligence, and Cloud Computing.
+                Currently, I am developing my skills in HTML, CSS, and JavaScript while continuously exploring new technologies and improving my problem-solving abilities.
+            </p>
+
+            <p class="about-content">
+                I consider creativity, curiosity, and a willingness to learn as some of my greatest strengths.
+                I believe in respecting every developer, sharing knowledge, embracing new experiences, and learning from others because growth comes through collaboration and continuous improvement.
+                My goal is to become a skilled Full-Stack Developer and contribute to building innovative digital solutions powered by modern technologies.
+            </p>
+
+            <div class="scroll">
+                <span>SCROLL</span>
+                <a href="#passion" class="down-arrow">↓</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="passion" id="passion">
+
+        <div class="passion-content">
+
+            <h1>MY PASSIONS</h1>
+
+            <p class="passion-intro">
+                Exploring technology, embracing creativity, and building
+                innovative solutions for tomorrow.
+            </p>
+
+            <div class="passion-cards">
+
+                <div class="passion-card">
+                    <h2>Software Engineering</h2>
+                    <p>
+                        Designing and developing reliable software solutions
+                        that solve real-world problems.
+                    </p>
+                </div>
+
+                <div class="passion-card">
+                    <h2>Web Development</h2>
+                    <p>
+                        Creating modern, responsive, and user-friendly
+                        websites and digital experiences.
+                    </p>
+                </div>
+
+                <div class="passion-card">
+                    <h2>Artificial Intelligence</h2>
+                    <p>
+                        Exploring intelligent technologies that make
+                        systems smarter and more helpful.
+                    </p>
+                </div>
+
+                <div class="passion-card">
+                    <h2>Cloud Computing</h2>
+                    <p>
+                        Discovering scalable technologies and modern
+                        cloud-based solutions.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="scroll-fav">
+            <span>SCROLL</span>
+            <a href="#favourites" class="down-arrow">↓</a>
+        </div>
+
+    </section>
+
+    <section class="favourites" id="favourites">
+
+        <div class="favourites-content">
+
+            <h1>MY FAVOURITES</h1>
+
+            <p class="favourites-intro">
+                The technologies, tools, and ideas that inspire my
+                creativity and encourage my continuous learning.
+            </p>
+
+            <div class="favourite-cards">
+
+                <div class="favourite-card">
+                    <h2>Favourite Technologies</h2>
+                    <p>HTML</p>
+                    <p>CSS</p>
+                    <p>JavaScript</p>
+                    <p>Artificial Intelligence</p>
+                    <p>Cloud Computing</p>
+                </div>
+
+                <div class="favourite-card">
+                    <h2>Favourite Tools</h2>
+                    <p>Visual Studio Code</p>
+                    <p>Git & GitHub</p>
+                    <p>Figma</p>
+                </div>
+
+                <div class="favourite-card">
+                    <h2>Learning Resources</h2>
+                    <p>FreeCodeCamp</p>
+                    <p>W3Schools</p>
+                    <p>SuperSimpleDev</p>
+                </div>
+
+                <div class="favourite-card">
+                    <h2>Inspirational Quotes</h2>
+                    <p>"Never stop learning."</p>
+                    <p>"Creativity is intelligence having fun."</p>
+                    <p>"Every problem is an opportunity to learn."</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="journey" id="journey">
+
+        <div class="journey-content">
+
+            <h1>MY JOURNEY</h1>
+
+            <p class="journey-intro">
+                Every step tells a story.
+                Every experience creates an opportunity to grow.
+            </p>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+
+                    <div class="timeline-year">2024</div>
+
+                    <div class="timeline-details">
+                        <h2>The Beginning</h2>
+                        <p>
+                            My journey into the world of
+                            technology and discovery began.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="timeline-item">
+
+                    <div class="timeline-year">2025</div>
+
+                    <div class="timeline-details">
+                        <h2>Exploring Technology</h2>
+                        <p>
+                            I started exploring programming,
+                            software development, and new ideas.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="timeline-item">
+
+                    <div class="timeline-year">2026</div>
+
+                    <div class="timeline-details">
+                        <h2>Growing and Building</h2>
+                        <p>
+                            I continued developing my technical
+                            knowledge and building my own projects.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="scroll-con">
+            <span>SCROLL</span>
+            <a href="#beyond" class="down-arrow">↓</a>
+        </div>
+
+    </section>
+
+    <section class="beyond" id="beyond">
+
+        <div class="beyond-content">
+
+            <h1>BEYOND TECHNOLOGY</h1>
+
+            <p class="beyond-intro">
+                There is more to who I am than the technologies I explore.
+                These are the interests and experiences that make my journey meaningful.
+            </p>
+
+            <div class="beyond-cards">
+
+                <div class="beyond-card">
+                    <h2>Personal Interests</h2>
+                    <p>
+                        Exploring different ideas, discovering new things,
+                        and enjoying the little moments of life.
+                    </p>
+                </div>
+
+                <div class="beyond-card">
+                    <h2>Creativity</h2>
+                    <p>
+                        Expressing ideas through imagination,
+                        design, and creative thinking.
+                    </p>
+                </div>
+
+                <div class="beyond-card">
+                    <h2>Learning & Discovery</h2>
+                    <p>
+                        Staying curious, learning continuously,
+                        and welcoming new experiences.
+                    </p>
+                </div>
+
+                <div class="beyond-card">
+                    <h2>Life Experiences</h2>
+                    <p>
+                        Appreciating meaningful experiences,
+                        personal growth, and the lessons
+                        that shape who I become.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="contact" id="contact">
+
+        <div class="contact-content">
+
+            <h1>LET'S CONNECT</h1>
+
+            <p class="contact-intro">
+                Have a project idea, an opportunity, or simply want to connect?
+                I'd love to hear from you!
+            </p>
+
+            <div class="contact-container">
+
+                <div class="contact-info">
+
+                    <h2>Get In Touch</h2>
+
+                    <p>
+                        I'm always open to learning, sharing ideas,
+                        collaborating, and exploring new opportunities.
+                    </p>
+
+                    <p>
+                        Email:
+                        <a href="mailto:mekidesmarye1919@gmail.com">
+                            mekidesmarye1919@gmail.com
+                        </a>
+                    </p>
+
+                </div>
+
+                <form class="contact-form">
+
+                    <input type="text" placeholder="Your Name" required>
+
+                    <input type="email" placeholder="Your Email" required>
+
+                    <input type="text" placeholder="Subject">
+
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+
+                    <button type="submit">Send Message</button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+    <footer class="footer">
+
+        <p>© 2026 Mekides Marye | Web Developer</p>
+
+    </footer>
+
 </body>
 </html>
